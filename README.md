@@ -1,70 +1,64 @@
-# Getting Started with Create React App
+📝 Task Manager App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, full-stack task management application built with React on the frontend and Spring Boot on the backend. This app allows users to create, view, and delete tasks, providing a seamless experience for managing daily tasks.
 
-## Available Scripts
+🚀 Features
 
-In the project directory, you can run:
+User-Friendly Interface: Intuitive and responsive design for easy navigation.
 
-### `npm start`
+CRUD Operations: Create, read, and delete tasks with real-time updates.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Modern UI: Clean and attractive layout with a gradient-themed background.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Backend Integration: Connected to a Spring Boot backend for task management.
 
-### `npm test`
+🛠️ Technologies Used
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Frontend: React, Axios
 
-### `npm run build`
+Backend: Spring Boot
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Styling: CSS-in-JS (React inline styles)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+📦 Installation
+Frontend
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Clone the repository:
 
-### `npm run eject`
+git clone https://github.com/AkhilBandari28/task-manager.git
+cd task-manager
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Install dependencies:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+npm install
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+Start the development server:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+npm start
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Backend
 
-### Code Splitting
+Clone the backend repository:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+git clone https://github.com/AkhilBandari28/task-manager-backend.git
+cd task-manager-backend
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Build and run the application using your preferred IDE or command line.
 
-### Making a Progressive Web App
+🔗 API Endpoints
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+GET /api/tasks: Retrieve all tasks
 
-### Advanced Configuration
+POST /api/tasks: Create a new task
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+DELETE /api/tasks/{id}: Delete a task by ID
 
-### Deployment
+📸 Screenshots
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+📄 License
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is licensed under the MIT License - see the LICENSE
+ file for details.
